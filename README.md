@@ -13,4 +13,4 @@ Van 13 años trabajando en administración contable, configurando ERPs y puntos 
 - ✉️ **Contacto:** [soylucatoons@gmail.com](mailto:soylucatoons@gmail.com)
 
 ### 🛠️ Tecnologías con las que trabajo
-`TypeScript` · `React` · `Python` · `SQL` · `Supabase` · `Odoo` · `HTML / CSS`
+`TypeScript` · `React` · `Python` · `SQL` · `Supabase` · `HTML / CSS`
