@@ -1,16 +1,16 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://lucatoons.com.ar">
+    <img src="./github-profile-banner-1200x300.png" alt="LUCATOONS — Lucas Miranda" width="100%" />
+  </a>
+</p>
 
-<!--
-**lucatoons/lucatoons** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hola, soy **Lucas Miranda** 👋
 
-Here are some ideas to get you started:
+Van 13 años trabajando en administración contable, configurando ERPs y puntos de venta. Hoy diseño soluciones y software web apoyándome en herramientas modernas e Inteligencia Artificial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 **Portfolio y Web Apps:** [lucatoons.com.ar](https://lucatoons.com.ar)
+- 💼 **LinkedIn:** [linkedin.com/in/lucasmirandau](https://www.linkedin.com/in/lucasmirandau/)
+- ✉️ **Contacto:** [soylucatoons@gmail.com](mailto:soylucatoons@gmail.com)
+
+### 🛠️ Tecnologías con las que trabajo
+`TypeScript` · `React` · `Python` · `SQL` · `Supabase` · `Odoo` · `HTML / CSS`
